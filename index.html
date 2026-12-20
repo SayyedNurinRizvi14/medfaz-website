@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MedFaz | Medical Products and Equipment</title>
+  <meta name="description" content="MedFaz supplies diagnostic devices, protective wear, patient care and first aid products to hospitals, clinics, pharmacies and homes across India.">
+  <meta name="theme-color" content="#eef1fb">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/images/logo-light.png" alt="" class="loader-logo">
+    <div class="loader-line"><span id="loaderBar"></span></div>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-inner wrap">
+      <a href="index.html" class="hdr-logo" aria-label="MedFaz home">
+        <img src="assets/images/logo-light.png" alt="MedFaz" class="logo-on-dark">
+        <img src="assets/images/logo.png" alt="" class="logo-on-light" aria-hidden="true">
+      </a>
+
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="#top" class="is-active">Home</a>
+        <div class="has-mega">
+          <button type="button" class="mega-btn" id="megaBtn" aria-expanded="false" aria-controls="mega">Products
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega">
+            <div class="mega-cats" id="megaCats"></div>
+            <a href="#products" class="mega-feature">
+              <span class="mono">New in Diagnostics</span>
+              <img src="assets/images/p-bp-monitor.webp" alt="Digital BP monitor" loading="lazy">
+              <b>Digital BP Monitor</b>
+              <small>Upper-arm cuff, readings in mmHg</small>
+            </a>
+          </div>
+        </div>
+        <a href="#categories">Categories</a>
+        <a href="#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="hdr-actions">
+        <button type="button" class="search-pill" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span>Search products</span>
+        </button>
+        <button type="button" class="icon-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 7V6a3 3 0 016 0v1"/></svg>
+          <span class="count" id="cartCount">0</span>
+        </button>
+        <a href="#offers" class="btn btn-sm btn-pill hdr-cta">Get a quote</a>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <div class="mnav-inner wrap">
+      <nav class="mnav-links" aria-label="Mobile">
+        <a href="#top">Home</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mnav-cats" id="mnavCats"></div>
+      <a href="#offers" class="btn btn-pill">Get a quote</a>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <section class="hero" id="hero" data-tone="light" aria-labelledby="heroTitle">
+      <div class="hero-pin">
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <video class="hero-video" id="heroVideo" muted playsinline preload="auto" aria-hidden="true"><source src="assets/images/journey-film.webm" type="video/webm"><source src="assets/images/journey-film.mp4" type="video/mp4"></video>
+        <img class="hero-video hero-plate" id="heroPlate" src="assets/images/hero-plate.webp" alt="" aria-hidden="true">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-flash" id="heroFlash" aria-hidden="true"></div>
+        <div class="hero-scrim" id="heroScrim" aria-hidden="true"></div>
+        <div class="orbit" id="orbit" aria-hidden="true">
+          <span class="chip">Diagnostics</span><span class="chip">Surgical</span><span class="chip">Protection</span>
+          <span class="chip">Patient care</span><span class="chip">Laboratory</span><span class="chip">Mobility</span>
+        </div>
+        <div class="hero-content wrap">
+          <div class="slide is-on" data-i="0">
+            <p class="eyebrow"><span class="dot"></span>MedFaz · Medical supplies</p>
+            <h1 class="slide-title" id="heroTitle"><span class="ln"><span class="lni">Care for every</span></span><span class="ln"><span class="lni"><em>heartbeat.</em></span></span></h1>
+            <p class="slide-desc">Diagnostic devices, surgical supplies and everyday medical essentials for hospitals, clinics and homes, checked before they reach you.</p>
+            <div class="slide-cta"><a href="#products" class="btn btn-pill magnetic">Shop products
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#categories" class="btn btn-ghost">Explore categories</a></div>
+          </div>
+          <div class="slide" data-i="1">
+            <p class="eyebrow"><span class="dot"></span>Six categories</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">Everything a clinic</span></span><span class="ln"><span class="lni"><em>runs on.</em></span></span></h2>
+            <p class="slide-desc">From stethoscopes and BP monitors to gloves, masks and lab consumables. One supplier, one order, delivered on time.</p>
+          </div>
+          <div class="slide" data-i="2">
+            <p class="eyebrow"><span class="dot"></span>Inside every order</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">Precision,</span></span><span class="ln"><span class="lni"><em>down to the cell.</em></span></span></h2>
+            <p class="slide-desc">Every device and consumable comes from certified manufacturers and is checked batch by batch before it leaves our warehouse.</p>
+          </div>
+          <div class="slide" data-i="3">
+            <p class="eyebrow"><span class="dot"></span>Why MedFaz</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">Clinical-grade,</span></span><span class="ln"><span class="lni"><em>delivered.</em></span></span></h2>
+            <ul class="facts"><li><b>500+</b><span>Products in stock</span></li><li><b>6</b><span>Categories</span></li><li><b>Pan-India</b><span>Delivery</span></li></ul>
+          </div>
+        </div>
+        <div class="hero-rail wrap" aria-hidden="true">
+          <ol class="rail" id="rail"><li class="is-on">Overview</li><li>Categories</li><li>Inside</li><li>Why MedFaz</li></ol>
+          <span class="mono scroll-note"><i></i>Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cats" id="categories" data-tone="light" aria-labelledby="catsTitle">
+      <div class="wrap">
+        <div class="sec-head sec-split">
+          <p class="eyebrow"><span class="dot"></span>Shop by category</p>
+          <div>
+            <h2 class="sec-title split" id="catsTitle">Everything your care team uses, <em>from one supplier.</em></h2>
+            <p class="sec-lede">From the OPD desk to the operation theatre. Choose a category to see its products.</p>
+          </div>
+        </div>
+        <div class="cgrid" id="cgrid"></div>
+      </div>
+    </section>
+
+    
+    <section class="mapped" id="mapped" data-tone="light" aria-labelledby="mapTitle">
+      <div class="map-pin">
+        <div class="wrap map-grid">
+          <div class="map-stage" aria-hidden="true">
+            <div class="map-big"><span class="mono">Category</span><b id="mapNum">01</b></div>
+            <div class="map-heart">
+              <div class="map-heart-in"><img src="assets/images/heart-final.webp" alt="" draggable="false"></div>
+              <span class="map-pt" style="--x:58%;--y:62%"></span>
+              <span class="map-pt" style="--x:56%;--y:15%"></span>
+              <span class="map-pt" style="--x:18%;--y:46%"></span>
+              <span class="map-pt" style="--x:88%;--y:34%"></span>
+              <span class="map-pt" style="--x:56%;--y:90%"></span>
+              <span class="map-pt" style="--x:42%;--y:74%"></span>
+              <div class="map-callout" id="mapCallout"><i></i><span><b id="mapCallName">Diagnostic Devices</b><small id="mapCallCount" class="mono">120+ items</small></span></div>
+            </div>
+          </div>
+          <div class="map-copy">
+            <p class="eyebrow"><span class="dot"></span>Mapped to the heart</p>
+            <h2 class="sec-title" id="mapTitle">Every category, <em>mapped to the heart.</em></h2>
+            <p class="sec-lede">Six categories, one standard. Scroll through them, or pick one.</p>
+            <div class="map-seg" id="mapSeg" role="tablist" aria-label="Categories"></div>
+            <div class="map-active" aria-live="polite">
+              <p class="mono map-idx"><span id="mapIdx">01</span><i></i><span>06</span></p>
+              <h3 class="map-name"><span id="mapName">Diagnostic Devices</span></h3>
+            </div>
+            <div class="map-card" id="mapCard"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="prods" id="products" data-tone="light" aria-labelledby="prodTitle">
+      <div class="wrap">
+        <div class="sec-head sec-row">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Featured products</p>
+            <h2 class="sec-title split" id="prodTitle">Most ordered <em>this month.</em></h2>
+          </div>
+          <div class="tabs" id="tabs" role="tablist" aria-label="Filter products">
+            <span class="tab-ink" id="tabInk" aria-hidden="true"></span>
+            <button type="button" role="tab" class="is-on" aria-selected="true" data-f="all">All</button>
+            <button type="button" role="tab" aria-selected="false" data-f="Diagnostics">Diagnostics</button>
+            <button type="button" role="tab" aria-selected="false" data-f="Protection">Protection</button>
+            <button type="button" role="tab" aria-selected="false" data-f="Care">Care &amp; First Aid</button>
+          </div>
+        </div>
+        <div class="pgrid" id="pgrid"></div>
+      </div>
+    </section>
+
+    <section class="promo" id="offers" data-tone="light" aria-labelledby="promoTitle">
+      <div class="wrap"><div class="promo-card">
+      <div class="promo-inner">
+        <div class="promo-copy">
+          <p class="eyebrow"><span class="dot"></span>Diagnostics week</p>
+          <h2 class="promo-title split" id="promoTitle">Up to 25% off <em>diagnostic devices.</em></h2>
+          <p class="promo-lede">BP monitors, thermometers, oximeters and stethoscopes for clinics and home care. Bulk pricing for hospitals and pharmacies.</p>
+          <div class="clock" aria-label="Offer ends in">
+            <div><b id="cD">00</b><span>Days</span></div>
+            <div><b id="cH">00</b><span>Hours</span></div>
+            <div><b id="cM">00</b><span>Min</span></div>
+            <div><b id="cS">00</b><span>Sec</span></div>
+          </div>
+          <div class="promo-ctas">
+            <a href="#products" class="btn btn-pill magnetic">Shop the offer
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <span class="promo-code mono">Code <b>CARE25</b></span>
+          </div>
+        </div>
+        <ul class="promo-items" id="promoItems"></ul>
+      </div>
+      <ul class="perks">
+        <li><b>Fast dispatch</b><span>Same day for orders before 2 pm</span></li>
+        <li><b>Genuine brands</b><span>From authorised distributors</span></li>
+        <li><b>Bulk pricing</b><span>Quotes for hospitals and pharmacies</span></li>
+        <li><b>Product help</b><span>Advice on choosing the right device</span></li>
+      </ul>
+      </div></div>
+    </section>
+
+    
+    <section class="pulse" id="journey" data-tone="light" aria-labelledby="pulseTitle">
+      <div class="pulse-pin">
+        <div class="wrap">
+          <div class="sec-head sec-split">
+            <p class="eyebrow"><span class="dot"></span>How ordering works</p>
+            <div><h2 class="sec-title" id="pulseTitle">From order to delivery, <em>on one pulse line.</em></h2></div>
+          </div>
+        </div>
+        <div class="pulse-track">
+          <svg class="pulse-svg" viewBox="0 0 1600 200" preserveAspectRatio="none" aria-hidden="true">
+            <path class="pulse-ghost" vector-effect="non-scaling-stroke" d="M0 100 H260 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H660 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H1060 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H1460 l8 -6 l8 6 H1600"/>
+            <path class="pulse-live" id="pulseLive" vector-effect="non-scaling-stroke" d="M0 100 H260 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H660 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H1060 l16 -12 l12 12 h14 l8 18 l16 -86 l16 100 l10 -20 h40 l20 -16 l20 16 H1460 l8 -6 l8 6 H1600"/>
+          </svg>
+          <span class="pulse-dot" id="pulseDot" aria-hidden="true"></span>
+          <ol class="pulse-steps" id="pulseSteps">
+            <li style="--x:20%"><span class="mono">01</span><h3>Choose</h3><p>Browse 500+ products, or send us your list.</p></li>
+            <li style="--x:45%"><span class="mono">02</span><h3>Quote</h3><p>Bulk pricing for hospitals within one working day.</p></li>
+            <li style="--x:70%"><span class="mono">03</span><h3>Dispatch</h3><p>Orders placed before 2 pm leave the same day.</p></li>
+            <li style="--x:89%"><span class="mono">04</span><h3>Delivered</h3><p>Packed to arrive intact, anywhere in India.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="subs" id="shop" data-tone="light" aria-labelledby="subTitle">
+      <div class="subs-pin">
+        <div class="wrap sec-head sec-row">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Sub categories</p>
+            <h2 class="sec-title split" id="subTitle">Find exactly <em>what you need.</em></h2>
+          </div>
+          <div class="subs-meta">
+            <span class="mono"><b id="subNow">01</b><span id="subTotal" hidden>14</span></span>
+            <div class="subs-bar"><i id="subBar"></i></div>
+          </div>
+        </div>
+        <div class="subs-rail" id="subsRail">
+          <div class="subs-track" id="subsTrack"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot" id="contact" data-tone="dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <h2 class="foot-title">Restock alerts and bulk offers, <em>once a month.</em></h2>
+          <form class="news" id="newsForm" novalidate>
+            <label for="newsEmail" class="sr">Email address</label>
+            <input type="email" id="newsEmail" placeholder="you@hospital.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="foot-cols">
+          <div><h3>Shop</h3><ul><li><a href="department.html?d=diagnostics">Diagnostics</a></li><li><a href="department.html?d=protection">Protection</a></li><li><a href="department.html?d=care">Patient care</a></li><li><a href="department.html?d=firstaid">First aid</a></li><li><a href="offers.html">Offers</a></li></ul></div>
+          <div><h3>Company</h3><ul><li><a href="about.html">About MedFaz</a></li><li><a href="bulk.html">Bulk orders</a></li><li><a href="quality.html">Quality promise</a></li><li><a href="careers.html">Careers</a></li><li><a href="insights.html">Insights</a></li></ul></div>
+          <div><h3>Help</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="help.html">FAQ</a></li><li><a href="track.html">Track order</a></li></ul></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <a href="index.html" class="foot-logo"><img src="assets/images/logo-light.png" alt="MedFaz"></a>
+        <p>&copy; <span id="year">2026</span> MedFaz. All rights reserved. 3D heart model by neshallads on Sketchfab (CC BY 4.0).</p>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms &amp; conditions</a></li><li><a href="sitemap.html">Sitemap</a></li></ul>
+        <div class="socials">
+          <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 110 4 2 2 0 010-4zM10 9h4v2c1-2 6-2.5 6 2v7h-4v-6c0-2-3-2-3 0v6h-3z"/></svg></a>
+        </div>
+        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="searchInput" class="sr">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search stethoscope, masks, thermometer..." autocomplete="off">
+        <button type="button" class="search-close" id="searchClose">Close</button>
+      </div>
+      <p class="search-hint mono" id="searchHint">Popular: BP monitor · N95 · Thermometer · First aid</p>
+      <ul class="search-list" id="searchList"></ul>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <img src="assets/images/p-first-aid-kit.webp" alt="">
+      <p>Your cart is empty. Add products to request a quotation.</p>
+    </div>
+    <div class="drawer-foot">
+      <p><span>Items</span><b id="cartItems">0</b></p>
+      <button type="button" class="btn btn-pill" id="cartQuote">Request quotation</button>
+    </div>
+  </aside>
+
+  <div class="qv" id="qv" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qvName">
+    <div class="qv-card">
+      <button type="button" class="icon-btn qv-close" id="qvClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="qv-media"><img id="qvImg" src="assets/images/p-stethoscope.webp" alt=""></div>
+      <div class="qv-body">
+        <p class="mono qv-cat" id="qvCat"></p>
+        <h2 id="qvName"></h2>
+        <p class="qv-desc" id="qvDesc"></p>
+        <dl class="qv-specs" id="qvSpecs"></dl>
+        <div class="qv-buy">
+          <div class="qty"><button type="button" id="qMinus" aria-label="Decrease">−</button><output id="qNum">1</output><button type="button" id="qPlus" aria-label="Increase">+</button></div>
+          <button type="button" class="btn btn-pill" id="qvAdd">Add to cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/js/vendor/three.bundle.min.js"></script>
+  <script src="assets/js/vendor/gltf-loader.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+  <script src="assets/js/vendor/Flip.min.js"></script>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/hero3d.js"></script>
+  <script src="assets/js/heart-travel.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/home-extra.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/transition.js"></script>
+</body>
+</html>

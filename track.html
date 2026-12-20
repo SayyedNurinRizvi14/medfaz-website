@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Track Your Order | MedFaz Medical Supplies</title>
+  <meta name="description" content="Track a MedFaz order with your order number and phone number.">
+  <meta name="theme-color" content="#eef1fb">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/content.css">
+</head>
+<body class="page-about page-shop page-product page-content" data-page="track">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/images/logo-light.png" alt="" class="loader-logo">
+    <div class="loader-line"><span id="loaderBar"></span></div>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-inner wrap">
+      <a href="index.html" class="hdr-logo" aria-label="MedFaz home">
+        <img src="assets/images/logo-light.png" alt="MedFaz" class="logo-on-dark">
+        <img src="assets/images/logo.png" alt="" class="logo-on-light" aria-hidden="true">
+      </a>
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <div class="has-mega">
+          <button type="button" class="mega-btn" id="megaBtn" aria-expanded="false" aria-controls="mega">Products
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega">
+            <div class="mega-cats" id="megaCats"></div>
+            <a href="index.html#products" class="mega-feature">
+              <span class="mono">New in Diagnostics</span>
+              <img src="assets/images/p-bp-monitor.webp" alt="Digital BP monitor" loading="lazy">
+              <b>Digital BP Monitor</b>
+              <small>Upper-arm cuff, readings in mmHg</small>
+            </a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="hdr-actions">
+        <button type="button" class="search-pill" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span>Search products</span>
+        </button>
+        <button type="button" class="icon-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 7V6a3 3 0 016 0v1"/></svg>
+          <span class="count" id="cartCount">0</span>
+        </button>
+        <a href="quote.html" class="btn btn-sm btn-pill hdr-cta">Get a quote</a>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <div class="mnav-inner wrap">
+      <nav class="mnav-links" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mnav-cats" id="mnavCats"></div>
+      <a href="quote.html" class="btn btn-pill">Get a quote</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="bk-film tr-film" id="trFilm" data-tone="light" aria-labelledby="trTitle">
+      <div class="bk-pin">
+        <video class="bk-video" id="trVideo" muted playsinline preload="auto" poster="assets/images/real-delivery-poster.webp" aria-hidden="true"><source src="assets/images/real-delivery.mp4" type="video/mp4"></video>
+        <div class="bk-scrim" aria-hidden="true"></div>
+        <div class="bk-film-ui wrap">
+          <div class="bk-ch is-on" data-ch="0">
+            <p class="eyebrow"><span class="dot"></span>Track order · From our door to yours</p>
+            <h1 class="bk-title" id="trTitle"><span class="bk-l"><span>Where is</span></span><span class="bk-l"><span><em>my order?</em></span></span></h1>
+            <p class="bk-lede">Follow every order through four clear steps, from the moment it is confirmed to the moment it is signed for.</p>
+            <div class="ch-ctas bk-ctas"><a href="#trackForm" class="btn btn-ink magnetic">Track my order <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="btn btn-line magnetic">Need help?</a></div>
+          </div>
+          <div class="bk-ch" data-ch="1"><h2 class="bk-h"><span class="bk-l"><span>Order</span></span><span class="bk-l"><span><em>confirmed.</em></span></span></h2><p class="bk-lede">Your quotation is approved and the order is booked. You receive an order number by message and email.</p></div>
+          <div class="bk-ch" data-ch="2"><h2 class="bk-h"><span class="bk-l"><span>Checked</span></span><span class="bk-l"><span><em>and packed.</em></span></span></h2><p class="bk-lede">Every item is checked for stock, expiry date and seal, then packed and labelled by category.</p></div>
+          <div class="bk-ch" data-ch="3"><h2 class="bk-h"><span class="bk-l"><span>On</span></span><span class="bk-l"><span><em>the way.</em></span></span></h2><p class="bk-lede">The order is handed to our delivery partner. Orders confirmed before 2 pm leave the same day.</p></div>
+          <div class="bk-ch" data-ch="4"><h2 class="bk-h"><span class="bk-l"><span>Delivered,</span></span><span class="bk-l"><span><em>and signed for.</em></span></span></h2><p class="bk-lede">Your order arrives at your address and is signed for by your team.</p></div>
+        </div>
+        <div class="bk-foot wrap" aria-hidden="true">
+          <ol class="bk-dots" id="trDots"><li class="on"></li><li></li><li></li><li></li><li></li></ol>
+          <p class="mono bk-name" id="trName">MedFaz · Track order</p>
+          <span class="mono bk-scroll">Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs tr-sec" data-tone="light" aria-labelledby="trFTitle">
+      <div class="wrap">
+        <div class="cs-split">
+          <div><p class="eyebrow rv"><span class="dot"></span>Track</p><h2 class="sec-title split" id="trFTitle">Your order, <em>step by step.</em></h2>
+            <p class="rv tr-lede">Enter your order number and the phone number on the order. Your order number is on your quotation confirmation and invoice.</p>
+            <ul class="bk-assure rv"><li>Four clear steps for every order</li><li>Same-day dispatch before 2 pm</li><li>A named contact for every delivery</li></ul></div>
+          <form class="cform tr-form" id="trackForm" novalidate><h3>Find my order</h3>
+            <div class="fld"><input id="tId" type="text" placeholder=" " required><label for="tId">Order number</label><small class="err-msg">Enter your order number.</small></div>
+            <div class="fld"><input id="tPhone" type="tel" placeholder=" " required><label for="tPhone">Phone number on the order</label><small class="err-msg">Enter a 10-digit mobile number.</small></div>
+            <div class="ct-foot"><p class="ct-note">Need help? Call the number on your invoice.</p><button type="submit" class="btn btn-ink magnetic">Track order <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></form>
+        </div>
+        <div class="track-out tr-out" id="trackOut" hidden>
+          <div class="tr-out-head"><p class="mono">Order <b id="trackRef"></b> · example view</p><span class="tr-pill">On the way</span></div>
+          <p class="note">Live tracking will show here once online ordering is connected. The steps below show how it will look.</p>
+          <div class="cs-steps" style="--n:4"><span class="line"></span><div class="cs-step"><span class="mono">01</span><h3>Confirmed</h3><p>Quotation approved and order confirmed.</p></div><div class="cs-step"><span class="mono">02</span><h3>Checked and packed</h3><p>Every item checked, then packed by category.</p></div><div class="cs-step"><span class="mono">03</span><h3>On the way</h3><p>Handed to the delivery partner, same day if placed before 2 pm.</p></div><div class="cs-step"><span class="mono">04</span><h3>Delivered</h3><p>Signed for at your address.</p></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="cs-cta" data-tone="light"><div class="wrap"><div class="cs-cta-card"><svg class="ecg" viewBox="0 0 520 120" aria-hidden="true"><path d="M0 60 H180 l14 -10 l12 10 h18 l10 16 l16 -66 l16 80 l12 -20 h36 l22 -14 l22 14 H520"/></svg><p class="eyebrow" style="color:rgba(255,255,255,.7)"><span class="dot"></span>MedFaz</p><h2>Questions about an order?</h2><p>Our team can help with delivery dates, changes and invoices.</p><div class="ch-ctas"><a href="contact.html" class="btn btn-pill magnetic">Contact us</a><a href="help.html" class="btn btn-line magnetic">Help centre</a></div></div></div></section>
+  </main>
+
+  <footer class="foot" id="contact" data-tone="dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <h2 class="foot-title">Restock alerts and bulk offers, <em>once a month.</em></h2>
+          <form class="news" id="newsForm" novalidate>
+            <label for="newsEmail" class="sr">Email address</label>
+            <input type="email" id="newsEmail" placeholder="you@hospital.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="foot-cols">
+          <div><h3>Shop</h3><ul><li><a href="department.html?d=diagnostics">Diagnostics</a></li><li><a href="department.html?d=protection">Protection</a></li><li><a href="department.html?d=care">Patient care</a></li><li><a href="department.html?d=firstaid">First aid</a></li><li><a href="offers.html">Offers</a></li></ul></div>
+          <div><h3>Company</h3><ul><li><a href="about.html">About MedFaz</a></li><li><a href="bulk.html">Bulk orders</a></li><li><a href="quality.html">Quality promise</a></li><li><a href="careers.html">Careers</a></li><li><a href="insights.html">Insights</a></li></ul></div>
+          <div><h3>Help</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="help.html">FAQ</a></li><li><a href="track.html">Track order</a></li></ul></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <a href="index.html" class="foot-logo"><img src="assets/images/logo-light.png" alt="MedFaz"></a>
+        <p>&copy; <span id="year">2026</span> MedFaz. All rights reserved. 3D heart model by neshallads on Sketchfab (CC BY 4.0). Product models on Sketchfab (CC BY 4.0): &ldquo;Medical First Aid Emergency Kit&rdquo; by Rayzngames, &ldquo;Scaniverse B Pmonitor&rdquo; by Mmmighty_Atom, &ldquo;Pulse oximeter &#8545;&rdquo; and &ldquo;Digital thermometer&rdquo; by 7634hosi, &ldquo;Medical Syringe&rdquo; by AlexOlTroi, &ldquo;Wheelchair&rdquo; by maxencerouillet, &ldquo;Doctor&rsquo;s stethoscope&rdquo; by Elvera.Viljoen, &ldquo;SURGICAL INSTRUMENT&rdquo; by ferofluid.</p>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms &amp; conditions</a></li><li><a href="sitemap.html">Sitemap</a></li></ul>
+        <div class="socials">
+          <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 110 4 2 2 0 010-4zM10 9h4v2c1-2 6-2.5 6 2v7h-4v-6c0-2-3-2-3 0v6h-3z"/></svg></a>
+        </div>
+        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="searchInput" class="sr">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search stethoscope, masks, thermometer..." autocomplete="off">
+        <button type="button" class="search-close" id="searchClose">Close</button>
+      </div>
+      <p class="search-hint mono" id="searchHint">Popular: BP monitor · N95 · Thermometer · First aid</p>
+      <ul class="search-list" id="searchList"></ul>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <img src="assets/images/p-first-aid-kit.webp" alt="">
+      <p>Your cart is empty. Add products to request a quotation.</p>
+    </div>
+    <div class="drawer-foot">
+      <p><span>Items</span><b id="cartItems">0</b></p>
+      <button type="button" class="btn btn-pill" id="cartQuote">Request quotation</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/js/vendor/three.bundle.min.js"></script>
+  <script src="assets/js/vendor/gltf-loader.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/scroll-film.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/transition.js"></script>
+</body>
+</html>

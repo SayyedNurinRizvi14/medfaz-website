@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Help Centre | MedFaz Medical Supplies</title>
+  <meta name="description" content="Answers to common questions about ordering, delivery, returns and payment at MedFaz.">
+  <meta name="theme-color" content="#eef1fb">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/content.css">
+</head>
+<body class="page-about page-shop page-product page-content" data-page="help">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/images/logo-light.png" alt="" class="loader-logo">
+    <div class="loader-line"><span id="loaderBar"></span></div>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-inner wrap">
+      <a href="index.html" class="hdr-logo" aria-label="MedFaz home">
+        <img src="assets/images/logo-light.png" alt="MedFaz" class="logo-on-dark">
+        <img src="assets/images/logo.png" alt="" class="logo-on-light" aria-hidden="true">
+      </a>
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <div class="has-mega">
+          <button type="button" class="mega-btn" id="megaBtn" aria-expanded="false" aria-controls="mega">Products
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega">
+            <div class="mega-cats" id="megaCats"></div>
+            <a href="index.html#products" class="mega-feature">
+              <span class="mono">New in Diagnostics</span>
+              <img src="assets/images/p-bp-monitor.webp" alt="Digital BP monitor" loading="lazy">
+              <b>Digital BP Monitor</b>
+              <small>Upper-arm cuff, readings in mmHg</small>
+            </a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="hdr-actions">
+        <button type="button" class="search-pill" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span>Search products</span>
+        </button>
+        <button type="button" class="icon-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 7V6a3 3 0 016 0v1"/></svg>
+          <span class="count" id="cartCount">0</span>
+        </button>
+        <a href="quote.html" class="btn btn-sm btn-pill hdr-cta">Get a quote</a>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <div class="mnav-inner wrap">
+      <nav class="mnav-links" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mnav-cats" id="mnavCats"></div>
+      <a href="quote.html" class="btn btn-pill">Get a quote</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="bk-film hs-film hp-film" id="hpFilm" data-tone="light" aria-labelledby="hpTitle">
+      <div class="bk-pin">
+        <video class="bk-video" id="hpVideo" muted playsinline preload="auto" poster="assets/images/real-consult-poster.webp" aria-hidden="true"><source src="assets/images/real-consult.mp4" type="video/mp4"></video>
+        <div class="bk-scrim" aria-hidden="true"></div>
+        <div class="bk-film-ui wrap">
+          <div class="bk-ch is-on" data-ch="0">
+            <p class="eyebrow"><span class="dot"></span>Help centre · Questions and answers</p>
+            <h1 class="bk-title" id="hpTitle"><span class="bk-l"><span>Answers,</span></span><span class="bk-l"><span><em>in plain words.</em></span></span></h1>
+            <p class="bk-lede">Search the questions we are asked most, or browse by topic. Still stuck? Our team replies within one working day.</p>
+            <div class="ch-ctas bk-ctas"><a href="#faqs" class="btn btn-ink magnetic">Browse questions <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="contact.html" class="btn btn-line magnetic">Contact us</a></div>
+          </div>
+          <div class="bk-ch" data-ch="1"><h2 class="bk-h"><span class="bk-l"><span>Ask anything,</span></span><span class="bk-l"><span><em>we listen.</em></span></span></h2><p class="bk-lede">Orders, delivery, returns, payment or products: every question gets a clear answer.</p></div>
+          <div class="bk-ch" data-ch="2"><h2 class="bk-h"><span class="bk-l"><span>Clear answers,</span></span><span class="bk-l"><span><em>fast.</em></span></span></h2><p class="bk-lede">Most answers are right here. For anything else, our team replies within one working day.</p></div>
+          <div class="bk-ch" data-ch="3"><h2 class="bk-h"><span class="bk-l"><span>Find your</span></span><span class="bk-l"><span><em>topic.</em></span></span></h2><p class="bk-lede">Browse by topic below, or search for a word.</p></div>
+        </div>
+        <div class="bk-foot wrap" aria-hidden="true">
+          <ol class="bk-dots" id="hpDots"><li class="on"></li><li></li><li></li><li></li></ol>
+          <p class="mono bk-name" id="hpName">MedFaz · Help centre</p>
+          <span class="mono bk-scroll">Scroll</span>
+        </div>
+      </div>
+    </section>
+    <section class="cs " id="faqs" data-tone="light"><div class="wrap"><div class="acc-wrap"><div class="acc-side"><div class="cs-head"><div><p class="eyebrow rv"><span class="dot"></span>Questions</p><h2 class="sec-title split">How can <em>we help?</em></h2></div></div>
+      <div class="acc-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="accSearch" type="search" placeholder="Search questions" aria-label="Search questions"></div>
+      <div class="acc-tabs"><button type="button" data-topic="all" class="on">All</button><button type="button" data-topic="orders">Orders</button><button type="button" data-topic="delivery">Delivery</button><button type="button" data-topic="returns">Returns</button><button type="button" data-topic="payment">Payment</button><button type="button" data-topic="products">Products</button></div></div>
+      <div class="acc-list faq-list"><details class="faq" data-topic="orders"><summary><span>How do I get a quotation?</span><i></i></summary><div class="faq-a"><p>Add products to your quote from the shop, or send us your full list. A product specialist replies with prices and delivery dates within one working day.</p></div></details><details class="faq" data-topic="orders"><summary><span>Can I order without an account?</span><i></i></summary><div class="faq-a"><p>Yes. Send your list through the quote page or the contact form. We confirm every order with you before it is dispatched.</p></div></details><details class="faq" data-topic="orders"><summary><span>Do you supply individuals as well as hospitals?</span><i></i></summary><div class="faq-a"><p>Yes. We supply hospitals, clinics, pharmacies and families caring for someone at home.</p></div></details><details class="faq" data-topic="orders"><summary><span>Can you source a product that is not listed?</span><i></i></summary><div class="faq-a"><p>Often, yes. We supply far more than we list online. Send the product name and quantity and we will check.</p></div></details><details class="faq" data-topic="delivery"><summary><span>When will my order leave?</span><i></i></summary><div class="faq-a"><p>Orders confirmed before 2 pm leave the same day. Your quotation shows the expected delivery date.</p></div></details><details class="faq" data-topic="delivery"><summary><span>Where do you deliver?</span><i></i></summary><div class="faq-a"><p>Delivery areas and charges are shown on your quotation before you confirm.</p></div></details><details class="faq" data-topic="delivery"><summary><span>How are products packed?</span><i></i></summary><div class="faq-a"><p>Devices and consumables are packed to arrive intact, and larger orders are packed by department.</p></div></details><details class="faq" data-topic="delivery"><summary><span>How do I track my order?</span><i></i></summary><div class="faq-a"><p>Use the Track order page with your order number and phone number, or call the number on your invoice.</p></div></details><details class="faq" data-topic="returns"><summary><span>Can I return a product?</span><i></i></summary><div class="faq-a"><p>Unopened products in their original packaging can usually be returned. Sterile and hygiene products cannot be returned once opened. See Returns for details.</p></div></details><details class="faq" data-topic="returns"><summary><span>What if something arrives damaged?</span><i></i></summary><div class="faq-a"><p>Tell us as soon as possible with a photo of the item and the packaging, and we will replace it.</p></div></details><details class="faq" data-topic="payment"><summary><span>How do I pay?</span><i></i></summary><div class="faq-a"><p>Payment options are shown on your quotation before you confirm.</p></div></details><details class="faq" data-topic="payment"><summary><span>Will I get a proper invoice?</span><i></i></summary><div class="faq-a"><p>Yes. Every order comes with an invoice for your records.</p></div></details><details class="faq" data-topic="products"><summary><span>Are your products genuine?</span><i></i></summary><div class="faq-a"><p>We buy only from certified manufacturers and authorised distributors, and check every batch on arrival.</p></div></details><details class="faq" data-topic="products"><summary><span>Can I get product documents?</span><i></i></summary><div class="faq-a"><p>Ask with your quotation and we will include the documents the manufacturer provides.</p></div></details><p class="acc-none" id="accNone" hidden>No questions match that. Try another word, or <a href="contact.html" style="color:var(--blue)">ask us directly</a>.</p></div></div></div></section>
+    <section class="cs dark" data-tone="dark"><div class="wrap"><div class="cs-head"><div><p class="eyebrow rv"><span class="dot"></span>At a glance</p><h2 class="sec-title split">The answers people <em>ask for most.</em></h2></div></div><div class="hp-quick"><div class="hp-q rv"><p class="hp-big">2 pm</p><p class="mono hp-k">Same-day dispatch</p><p class="hp-t">Orders confirmed before 2 pm leave the same day.</p></div><div class="hp-q rv"><p class="hp-big">1 day</p><p class="mono hp-k">Reply time</p><p class="hp-t">Our team replies within one working day.</p></div><div class="hp-q rv"><p class="hp-big">100%</p><p class="mono hp-k">Checked stock</p><p class="hp-t">Every batch is checked on arrival from certified sources.</p></div></div></div></section>
+    <section class="cs alt" data-tone="light"><div class="wrap"><div class="cs-head"><div><p class="eyebrow rv"><span class="dot"></span>More help</p><h2 class="sec-title split">Helpful <em>pages.</em></h2></div></div><div class="cs-cards"><div class="cs-card"><span class="mono">01</span><h3>Shipping and delivery</h3><p>When orders leave, how they are packed and how to track them.</p><a class="cs-more" href="shipping.html">Read more ↗</a></div><div class="cs-card"><span class="mono">02</span><h3>Returns and refunds</h3><p>What can be returned, and how.</p><a class="cs-more" href="returns.html">Read more ↗</a></div><div class="cs-card"><span class="mono">03</span><h3>Track your order</h3><p>Find out where your order is.</p><a class="cs-more" href="track.html">Track order ↗</a></div></div></div></section>
+    <section class="cs-cta" data-tone="light"><div class="wrap"><div class="cs-cta-card"><svg class="ecg" viewBox="0 0 520 120" aria-hidden="true"><path d="M0 60 H180 l14 -10 l12 10 h18 l10 16 l16 -66 l16 80 l12 -20 h36 l22 -14 l22 14 H520"/></svg><p class="eyebrow" style="color:rgba(255,255,255,.7)"><span class="dot"></span>MedFaz</p><h2>Still need help?</h2><p>Write to us or call during office hours. We reply within one working day.</p><div class="ch-ctas"><a href="contact.html" class="btn btn-pill magnetic">Contact us</a><a href="quote.html" class="btn btn-line magnetic">Request a quotation</a></div></div></div></section>
+  </main>
+
+  <footer class="foot" id="contact" data-tone="dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <h2 class="foot-title">Restock alerts and bulk offers, <em>once a month.</em></h2>
+          <form class="news" id="newsForm" novalidate>
+            <label for="newsEmail" class="sr">Email address</label>
+            <input type="email" id="newsEmail" placeholder="you@hospital.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="foot-cols">
+          <div><h3>Shop</h3><ul><li><a href="department.html?d=diagnostics">Diagnostics</a></li><li><a href="department.html?d=protection">Protection</a></li><li><a href="department.html?d=care">Patient care</a></li><li><a href="department.html?d=firstaid">First aid</a></li><li><a href="offers.html">Offers</a></li></ul></div>
+          <div><h3>Company</h3><ul><li><a href="about.html">About MedFaz</a></li><li><a href="bulk.html">Bulk orders</a></li><li><a href="quality.html">Quality promise</a></li><li><a href="careers.html">Careers</a></li><li><a href="insights.html">Insights</a></li></ul></div>
+          <div><h3>Help</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="help.html">FAQ</a></li><li><a href="track.html">Track order</a></li></ul></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <a href="index.html" class="foot-logo"><img src="assets/images/logo-light.png" alt="MedFaz"></a>
+        <p>&copy; <span id="year">2026</span> MedFaz. All rights reserved. 3D heart model by neshallads on Sketchfab (CC BY 4.0). Product models on Sketchfab (CC BY 4.0): &ldquo;Medical First Aid Emergency Kit&rdquo; by Rayzngames, &ldquo;Scaniverse B Pmonitor&rdquo; by Mmmighty_Atom, &ldquo;Pulse oximeter &#8545;&rdquo; and &ldquo;Digital thermometer&rdquo; by 7634hosi, &ldquo;Medical Syringe&rdquo; by AlexOlTroi, &ldquo;Wheelchair&rdquo; by maxencerouillet, &ldquo;Doctor&rsquo;s stethoscope&rdquo; by Elvera.Viljoen, &ldquo;SURGICAL INSTRUMENT&rdquo; by ferofluid.</p>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms &amp; conditions</a></li><li><a href="sitemap.html">Sitemap</a></li></ul>
+        <div class="socials">
+          <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 110 4 2 2 0 010-4zM10 9h4v2c1-2 6-2.5 6 2v7h-4v-6c0-2-3-2-3 0v6h-3z"/></svg></a>
+        </div>
+        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="searchInput" class="sr">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search stethoscope, masks, thermometer..." autocomplete="off">
+        <button type="button" class="search-close" id="searchClose">Close</button>
+      </div>
+      <p class="search-hint mono" id="searchHint">Popular: BP monitor · N95 · Thermometer · First aid</p>
+      <ul class="search-list" id="searchList"></ul>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <img src="assets/images/p-first-aid-kit.webp" alt="">
+      <p>Your cart is empty. Add products to request a quotation.</p>
+    </div>
+    <div class="drawer-foot">
+      <p><span>Items</span><b id="cartItems">0</b></p>
+      <button type="button" class="btn btn-pill" id="cartQuote">Request quotation</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/js/vendor/three.bundle.min.js"></script>
+  <script src="assets/js/vendor/gltf-loader.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/scroll-film.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/transition.js"></script>
+</body>
+</html>

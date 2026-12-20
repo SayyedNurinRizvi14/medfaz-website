@@ -1,0 +1,23 @@
+window.ThanksStage = function(wrap) {
+  if (!wrap) return null;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const v = document.createElement("video");
+  v.className = "ty-vid";
+  v.muted = true;
+  v.loop = true;
+  v.playsInline = true;
+  v.setAttribute("playsinline", "");
+  v.setAttribute("aria-hidden", "true");
+  v.preload = "auto";
+  v.poster = "assets/images/real-delivery2-poster.webp";
+  v.src = "assets/images/real-delivery2.mp4";
+  wrap.appendChild(v);
+  if (!reduce) v.play().catch(() => {});
+  const c = document.createElement("div");
+  c.className = "ty-check";
+  c.setAttribute("aria-hidden", "true");
+  c.innerHTML = '<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><path d="M38 61l15 15 30-32"/></svg><span class="mono">Request received</span>';
+  wrap.appendChild(c);
+  requestAnimationFrame(() => setTimeout(() => c.classList.add("on"), reduce ? 0 : 500));
+  return {};
+};

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Quality Promise | MedFaz Medical Supplies</title>
+  <meta name="description" content="How MedFaz checks every product: certified sources, inspection on arrival, careful storage and dispatch.">
+  <meta name="theme-color" content="#eef1fb">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/content.css">
+</head>
+<body class="page-about page-shop page-product page-content" data-page="quality">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/images/logo-light.png" alt="" class="loader-logo">
+    <div class="loader-line"><span id="loaderBar"></span></div>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-inner wrap">
+      <a href="index.html" class="hdr-logo" aria-label="MedFaz home">
+        <img src="assets/images/logo-light.png" alt="MedFaz" class="logo-on-dark">
+        <img src="assets/images/logo.png" alt="" class="logo-on-light" aria-hidden="true">
+      </a>
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <div class="has-mega">
+          <button type="button" class="mega-btn" id="megaBtn" aria-expanded="false" aria-controls="mega">Products
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega">
+            <div class="mega-cats" id="megaCats"></div>
+            <a href="index.html#products" class="mega-feature">
+              <span class="mono">New in Diagnostics</span>
+              <img src="assets/images/p-bp-monitor.webp" alt="Digital BP monitor" loading="lazy">
+              <b>Digital BP Monitor</b>
+              <small>Upper-arm cuff, readings in mmHg</small>
+            </a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="hdr-actions">
+        <button type="button" class="search-pill" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span>Search products</span>
+        </button>
+        <button type="button" class="icon-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 7V6a3 3 0 016 0v1"/></svg>
+          <span class="count" id="cartCount">0</span>
+        </button>
+        <a href="quote.html" class="btn btn-sm btn-pill hdr-cta">Get a quote</a>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <div class="mnav-inner wrap">
+      <nav class="mnav-links" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mnav-cats" id="mnavCats"></div>
+      <a href="quote.html" class="btn btn-pill">Get a quote</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="ql-hero" id="qlHero" data-tone="dark" aria-labelledby="qlTitle"><div class="ql-pin">
+      <video class="ql-video" id="qlVideo" muted playsinline preload="auto" poster="assets/images/real-cleanroom-poster.webp" aria-hidden="true"><source src="assets/images/real-cleanroom.mp4" type="video/mp4"></video>
+      <div class="ql-shade" aria-hidden="true"></div>
+      <div class="wrap ql-in">
+        <p class="eyebrow ql-eye"><span class="dot"></span>Quality promise</p>
+        <h1 id="qlTitle" class="ql-title"><span>Checked,</span><span><em>before it reaches you.</em></span></h1>
+        <p class="ql-lede">Every product comes from a certified source and is inspected on arrival. Here is exactly what we check, and why.</p>
+      </div>
+      <div class="ql-hud" aria-hidden="true"><div class="ql-hcount"><span class="mono">Checks passed</span><b id="qlCount">0</b><i>of 4</i></div>
+        <ol class="ql-hlist"><li data-c="1">Packaging</li><li data-c="2">Expiry dates</li><li data-c="3">Seals</li><li data-c="4">Documents</li></ol></div>
+    </div></section>
+    <section class="ql-view" aria-labelledby="vTitle"><div class="wrap ql-vgrid">
+      <div><p class="eyebrow"><span class="dot"></span>Inspect it yourself</p><h2 id="vTitle" class="sh2-h2">Four checks <em>on every batch.</em></h2><p class="ql-vlead">Tap a point on the box, or drag to turn it, to see what our team checks before anything reaches your shelf.</p>
+        <div class="ql-tabs" id="qlTabs"><button type="button" data-spot="packaging" class="on">Packaging</button><button type="button" data-spot="expiry">Expiry dates</button><button type="button" data-spot="seal">Seals</button><button type="button" data-spot="documents">Documents</button></div><div class="ql-panels"><div class="qv-p" data-p="packaging"><h3>Packaging</h3><p>Outer and inner packaging must be intact, clean and correctly labelled. Anything crushed, wet or torn is set aside and never sent out.</p></div><div class="qv-p" data-p="expiry" hidden><h3>Expiry dates</h3><p>Batch and expiry dates are recorded on arrival, so older stock leaves first and nothing reaches you close to its expiry date.</p></div><div class="qv-p" data-p="seal" hidden><h3>Seals</h3><p>Sterile and sealed items are checked for unbroken seals before they are stored. A broken seal means the item is not supplied.</p></div><div class="qv-p" data-p="documents" hidden><h3>Documents</h3><p>The documents that come with each batch, such as certificates and instructions, are checked against the order.</p></div></div></div>
+      <div class="qv-stage" id="qlStage" role="img" aria-label="A MedFaz product box you can turn, with four inspection points"><button type="button" class="qv-dot" data-spot="packaging" aria-label="Packaging"><span>01</span></button><button type="button" class="qv-dot" data-spot="expiry" aria-label="Expiry dates"><span>02</span></button><button type="button" class="qv-dot" data-spot="seal" aria-label="Seals"><span>03</span></button><button type="button" class="qv-dot" data-spot="documents" aria-label="Documents"><span>04</span></button><span class="qv-hint mono">Drag to turn</span></div>
+    </div></section>
+    <section class="ql-bento" aria-labelledby="bTitle"><div class="wrap">
+      <div class="ql-bhead"><p class="eyebrow"><span class="dot"></span>Our standards</p><h2 id="bTitle" class="sh2-h2">Quality, <em>from source to shelf.</em></h2></div>
+      <div class="ql-grid">
+        <article class="ql-b ql-b1 rv"><p class="mono">Source</p><h3>Certified makers and authorised distributors only.</h3><p>We do not buy from unknown or grey-market sellers. Every product line has a known, checked source.</p><span class="ql-big">01</span></article>
+        <article class="ql-b ql-b2 rv"><p class="mono">Check</p><h3>Inspected on arrival.</h3><p>Packaging, dates, seals and documents, on every batch.</p></article>
+        <article class="ql-b ql-b3 rv"><p class="mono">Store</p><h3>Kept apart by type.</h3><p>Sterile and temperature-sensitive items are stored separately, away from heat and light.</p></article>
+        <article class="ql-b ql-b4 rv"><p class="mono">Dispatch</p><h3>Older stock first.</h3><p>First-expiry, first-out, so you never receive stock close to its date.</p></article>
+        <article class="ql-b ql-b5 rv"><p class="mono">Support</p><h3>A real person answers.</h3><p>Questions about a product, its source or its storage go straight to our team.</p></article>
+      </div></div></section>
+    <section class="ql-docs" data-tone="dark" aria-labelledby="dTitle"><div class="wrap ql-dgrid">
+      <div class="ql-stack" aria-hidden="true"><div class="ql-doc d1"><b>Certificate of conformity</b><i></i><i></i><i></i><i></i><span>Verified</span></div><div class="ql-doc d2"><b>Batch record</b><i></i><i></i><i></i><span>MF-B2611</span></div><div class="ql-doc d3"><b>Instructions for use</b><i></i><i></i><i></i><i></i></div></div>
+      <div><p class="eyebrow"><span class="dot"></span>Paperwork</p><h2 id="dTitle" class="sh2-h2 sh2-light">Documents <em>you can see.</em></h2><p class="ql-dp">Hospitals and clinics often need product documents for their own records. Ask for them with your quotation and we will include what the manufacturer provides.</p>
+        <ul class="ql-dl"><li><b>Ask with your quote</b><span>Mention the documents you need in your list.</span></li><li><b>Batch details</b><span>Batch and expiry information for each product line.</span></li><li><b>Product questions</b><span>Our team answers questions about sources and storage directly.</span></li></ul>
+        <a class="btn btn-ink ql-dbtn" href="quote.html">Request with a quotation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div></section>
+    <section class="cs-cta" data-tone="light"><div class="wrap"><div class="cs-cta-card"><svg class="ecg" viewBox="0 0 520 120" aria-hidden="true"><path d="M0 60 H180 l14 -10 l12 10 h18 l10 16 l16 -66 l16 80 l12 -20 h36 l22 -14 l22 14 H520"/></svg><p class="eyebrow" style="color:rgba(255,255,255,.7)"><span class="dot"></span>MedFaz</p><h2>Questions about a product?</h2><p>Ask a product specialist about sources, documents or storage.</p><div class="ch-ctas"><a href="contact.html" class="btn btn-pill magnetic">Ask a specialist</a><a href="shop.html" class="btn btn-line magnetic">Browse products</a></div></div></div></section>
+  </main>
+
+  <footer class="foot" id="contact" data-tone="dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <h2 class="foot-title">Restock alerts and bulk offers, <em>once a month.</em></h2>
+          <form class="news" id="newsForm" novalidate>
+            <label for="newsEmail" class="sr">Email address</label>
+            <input type="email" id="newsEmail" placeholder="you@hospital.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="foot-cols">
+          <div><h3>Shop</h3><ul><li><a href="department.html?d=diagnostics">Diagnostics</a></li><li><a href="department.html?d=protection">Protection</a></li><li><a href="department.html?d=care">Patient care</a></li><li><a href="department.html?d=firstaid">First aid</a></li><li><a href="offers.html">Offers</a></li></ul></div>
+          <div><h3>Company</h3><ul><li><a href="about.html">About MedFaz</a></li><li><a href="bulk.html">Bulk orders</a></li><li><a href="quality.html">Quality promise</a></li><li><a href="careers.html">Careers</a></li><li><a href="insights.html">Insights</a></li></ul></div>
+          <div><h3>Help</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="help.html">FAQ</a></li><li><a href="track.html">Track order</a></li></ul></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <a href="index.html" class="foot-logo"><img src="assets/images/logo-light.png" alt="MedFaz"></a>
+        <p>&copy; <span id="year">2026</span> MedFaz. All rights reserved. 3D heart model by neshallads on Sketchfab (CC BY 4.0). Product models on Sketchfab (CC BY 4.0): &ldquo;Medical First Aid Emergency Kit&rdquo; by Rayzngames, &ldquo;Scaniverse B Pmonitor&rdquo; by Mmmighty_Atom, &ldquo;Pulse oximeter &#8545;&rdquo; and &ldquo;Digital thermometer&rdquo; by 7634hosi, &ldquo;Medical Syringe&rdquo; by AlexOlTroi, &ldquo;Wheelchair&rdquo; by maxencerouillet, &ldquo;Doctor&rsquo;s stethoscope&rdquo; by Elvera.Viljoen, &ldquo;SURGICAL INSTRUMENT&rdquo; by ferofluid.</p>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms &amp; conditions</a></li><li><a href="sitemap.html">Sitemap</a></li></ul>
+        <div class="socials">
+          <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 110 4 2 2 0 010-4zM10 9h4v2c1-2 6-2.5 6 2v7h-4v-6c0-2-3-2-3 0v6h-3z"/></svg></a>
+        </div>
+        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="searchInput" class="sr">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search stethoscope, masks, thermometer..." autocomplete="off">
+        <button type="button" class="search-close" id="searchClose">Close</button>
+      </div>
+      <p class="search-hint mono" id="searchHint">Popular: BP monitor · N95 · Thermometer · First aid</p>
+      <ul class="search-list" id="searchList"></ul>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <img src="assets/images/p-first-aid-kit.webp" alt="">
+      <p>Your cart is empty. Add products to request a quotation.</p>
+    </div>
+    <div class="drawer-foot">
+      <p><span>Items</span><b id="cartItems">0</b></p>
+      <button type="button" class="btn btn-pill" id="cartQuote">Request quotation</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/js/vendor/three.bundle.min.js"></script>
+  <script src="assets/js/vendor/gltf-loader.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/catalog.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/scroll-film.js"></script>
+  <script src="assets/js/quality-viewer.js"></script>
+  <script src="assets/js/content.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/transition.js"></script>
+</body>
+</html>

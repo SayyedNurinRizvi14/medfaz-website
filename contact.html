@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact MedFaz | Quotations, Product Help and Order Support</title>
+  <meta name="description" content="Contact MedFaz for hospital and clinic quotations, help choosing a medical device, or support with an order. We reply within one working day.">
+  <meta name="theme-color" content="#eef1fb">
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body class="page-about page-contact" data-page="contact">
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <img src="assets/images/logo-light.png" alt="" class="loader-logo">
+    <div class="loader-line"><span id="loaderBar"></span></div>
+  </div>
+
+  <header class="hdr" id="hdr">
+    <div class="hdr-inner wrap">
+      <a href="index.html" class="hdr-logo" aria-label="MedFaz home">
+        <img src="assets/images/logo-light.png" alt="MedFaz" class="logo-on-dark">
+        <img src="assets/images/logo.png" alt="" class="logo-on-light" aria-hidden="true">
+      </a>
+      <nav class="hdr-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <div class="has-mega">
+          <button type="button" class="mega-btn" id="megaBtn" aria-expanded="false" aria-controls="mega">Products
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="mega" id="mega">
+            <div class="mega-cats" id="megaCats"></div>
+            <a href="index.html#products" class="mega-feature">
+              <span class="mono">New in Diagnostics</span>
+              <img src="assets/images/p-bp-monitor.webp" alt="Digital BP monitor" loading="lazy">
+              <b>Digital BP Monitor</b>
+              <small>Upper-arm cuff, readings in mmHg</small>
+            </a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html" class="is-active" aria-current="page">Contact</a>
+      </nav>
+      <div class="hdr-actions">
+        <button type="button" class="search-pill" id="searchOpen" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <span>Search products</span>
+        </button>
+        <button type="button" class="icon-btn" id="cartOpen" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8z"/><path d="M9 7V6a3 3 0 016 0v1"/></svg>
+          <span class="count" id="cartCount">0</span>
+        </button>
+        <a href="#write" class="btn btn-sm btn-pill hdr-cta">Get a quote</a>
+        <button type="button" class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mnav" id="mnav" aria-hidden="true">
+    <div class="mnav-inner wrap">
+      <nav class="mnav-links" aria-label="Mobile">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <a href="about.html">About</a>
+        <a href="index.html#offers">Offers</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="mnav-cats" id="mnavCats"></div>
+      <a href="#write" class="btn btn-pill">Get a quote</a>
+    </div>
+  </div>
+
+  <main id="top">
+
+    
+    <section class="hero" id="hero" data-tone="light" aria-labelledby="heroTitle">
+      <div class="hero-pin">
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <video class="hero-video" id="heroVideo" muted playsinline preload="auto" aria-hidden="true"><source src="assets/images/journey-film.webm" type="video/webm"><source src="assets/images/journey-film.mp4" type="video/mp4"></video>
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-flash" id="heroFlash" aria-hidden="true"></div>
+        <div class="hero-scrim" id="heroScrim" aria-hidden="true"></div>
+        <div class="orbit" id="orbit" aria-hidden="true">
+          <span class="chip">Diagnostics</span><span class="chip">Surgical</span><span class="chip">Protection</span>
+          <span class="chip">Patient care</span><span class="chip">Laboratory</span><span class="chip">Mobility</span>
+        </div>
+        <div class="hero-content wrap">
+          <div class="slide is-on" data-i="0">
+            <p class="eyebrow"><span class="dot"></span>Contact MedFaz</p>
+            <h1 class="slide-title" id="heroTitle"><span class="ln"><span class="lni">Talk to people</span></span><span class="ln"><span class="lni"><em>who know medicine.</em></span></span></h1>
+            <p class="slide-desc">A quotation for your hospital, help choosing a device, or a question about an order. A real person replies within one working day.</p>
+            <div class="ct-quick">
+              <a href="#write" class="ct-q magnetic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span><small class="mono">Phone</small><b>Request a call back</b></span></a>
+              <a href="mailto:info@medfaz.com" class="ct-q magnetic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg><span><small class="mono">Email</small><b>info@medfaz.com</b></span></a>
+            </div>
+          </div>
+          <div class="slide" data-i="1">
+            <p class="eyebrow"><span class="dot"></span>Six categories</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">Every category,</span></span><span class="ln"><span class="lni"><em>its own expert.</em></span></span></h2>
+            <p class="slide-desc">Diagnostics, surgical, protection, patient care, laboratory and mobility. Your question goes to someone who knows that product.</p>
+          </div>
+          <div class="slide" data-i="2">
+            <p class="eyebrow"><span class="dot"></span>Inside every answer</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">Every question,</span></span><span class="ln"><span class="lni"><em>answered with care.</em></span></span></h2>
+            <p class="slide-desc">We check stock, batch and delivery before we reply, so the answer you get is one you can plan around.</p>
+          </div>
+          <div class="slide" data-i="3">
+            <p class="eyebrow"><span class="dot"></span>Write to us</p>
+            <h2 class="slide-title"><span class="ln"><span class="lni">We are listening.</span></span><span class="ln"><span class="lni"><em>Let's talk.</em></span></span></h2>
+            <p class="slide-desc">Replies within one working day, Monday to Saturday.</p>
+            <div class="slide-cta"><a href="#write" class="btn btn-pill magnetic">Write to us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a href="#write" class="btn btn-ghost">Request a call back</a></div>
+          </div>
+        </div>
+        <div class="hero-rail wrap" aria-hidden="true">
+          <ol class="rail" id="rail"><li class="is-on">Contact</li><li>Categories</li><li>Inside</li><li>Write</li></ol>
+          <span class="mono scroll-note"><i></i>Scroll</span>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="ct-form-sec" id="write" data-tone="light" aria-labelledby="formTitle">
+      <div class="wrap ct-grid">
+        <div class="ct-side">
+          <p class="eyebrow rv"><span class="dot"></span>Write to us</p>
+          <h2 class="sec-title split" id="formTitle">Tell us what <em>you need.</em></h2>
+          <p class="ct-lede rv">The more you tell us, the faster we can help. For bulk orders, list the products and quantities and we will send a full quotation.</p>
+          <ul class="ct-steps rv">
+            <li><span class="mono">01</span>You send the form</li>
+            <li><span class="mono">02</span>A product specialist reviews it</li>
+            <li><span class="mono">03</span>We call or email you back within one working day</li>
+          </ul>
+        </div>
+        <form class="ct-form" id="ctForm" novalidate>
+          <fieldset class="ct-topics">
+            <legend class="mono">I want to</legend>
+            <label><input type="radio" name="topic" value="quote" checked><span>Get a quotation</span></label>
+            <label><input type="radio" name="topic" value="product"><span>Ask about a product</span></label>
+            <label><input type="radio" name="topic" value="order"><span>Get help with an order</span></label>
+            <label><input type="radio" name="topic" value="partner"><span>Become a partner</span></label>
+          </fieldset>
+          <div class="ct-row">
+            <div class="fld"><input id="fName" name="name" type="text" placeholder=" " autocomplete="name" required><label for="fName">Full name</label><small class="err-msg">Please enter your name.</small></div>
+            <div class="fld"><input id="fOrg" name="org" type="text" placeholder=" " autocomplete="organization"><label for="fOrg">Hospital, clinic or pharmacy</label></div>
+          </div>
+          <div class="ct-row">
+            <div class="fld"><input id="fPhone" name="phone" type="tel" placeholder=" " autocomplete="tel" required inputmode="tel"><label for="fPhone">Phone number</label><small class="err-msg">Enter a 10-digit mobile number.</small></div>
+            <div class="fld"><input id="fEmail" name="email" type="email" placeholder=" " autocomplete="email" required><label for="fEmail">Email address</label><small class="err-msg">Enter a valid email, for example name@clinic.com.</small></div>
+          </div>
+          <div class="fld fld-select"><select id="fType" name="type" required><option value="" selected disabled hidden></option><option>Hospital</option><option>Clinic or doctor</option><option>Pharmacy</option><option>Home care</option><option>Other</option></select><label for="fType">I am buying for</label><small class="err-msg">Choose one option.</small>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+          <div class="fld"><textarea id="fMsg" name="message" rows="5" placeholder=" " required></textarea><label for="fMsg">Products, quantities or your question</label><small class="err-msg">Tell us a little about what you need.</small></div>
+          <div class="ct-foot">
+            <p class="ct-note">We only use your details to reply to this message.</p>
+            <button type="submit" class="btn btn-ink magnetic">Send message <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+          <div class="ct-done" id="ctDone" aria-live="polite">
+            <svg viewBox="0 0 200 60" aria-hidden="true"><path d="M0 30 H62 l8 -6 l6 6 h8 l5 9 l9 -36 l9 44 l6 -11 h16 l10 -7 l10 7 H200"/></svg>
+            <h3>Message received.</h3>
+            <p>Thank you. Our team will get back to you within one working day.</p>
+            <button type="button" class="btn btn-line" id="ctAgain">Send another message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    
+    <section class="ct-desks" data-tone="light" aria-labelledby="deskTitle">
+      <div class="wrap">
+        <div class="sec-head sec-row">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Reach the right team</p>
+            <h2 class="sec-title split" id="deskTitle">Four desks, <em>one promise.</em></h2>
+          </div>
+        </div>
+        <div class="desk-grid">
+          <article class="desk"><span class="mono">Sales and quotations</span><h3>New orders and bulk pricing</h3><p>Hospital, clinic and pharmacy quotations, rate contracts and scheduled supply.</p><a href="mailto:info@medfaz.com" class="desk-link">info@medfaz.com <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></article>
+          <article class="desk"><span class="mono">Product advice</span><h3>Help choosing a device</h3><p>Not sure which monitor, thermometer or glove fits your use? Ask a specialist.</p><a href="#write" class="desk-link">Ask a question <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></article>
+          <article class="desk"><span class="mono">Order support</span><h3>Delivery, returns and invoices</h3><p>Track an order, request a return or get a copy of your invoice.</p><a href="#write" class="desk-link">Get order help <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></article>
+          <article class="desk"><span class="mono">Partnerships</span><h3>Manufacturers and distributors</h3><p>Want MedFaz to stock your products? Send your catalogue and certifications.</p><a href="#write" class="desk-link">Partner with us <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></article>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="ct-visit" data-tone="light" aria-labelledby="visitTitle">
+      <div class="wrap">
+        <div class="visit-card">
+          <div class="visit-media visit-vid"><video autoplay muted loop playsinline preload="metadata" poster="assets/images/real-reception-poster.webp" aria-hidden="true"><source src="assets/images/real-reception.mp4" type="video/mp4"></video><p class="mono clock-read" id="clockRead"></p></div>
+          <div class="visit-text">
+            <p class="eyebrow"><span class="dot"></span>Visit or call</p>
+            <h2 class="sec-title" id="visitTitle">We are open <em>six days a week.</em></h2>
+            <dl class="visit-dl">
+              <div><dt class="mono">Office</dt><dd>MedFaz head office<br>India</dd></div>
+              <div><dt class="mono">Hours</dt><dd>Monday to Saturday<br>9:30 am to 6:30 pm</dd></div>
+              <div><dt class="mono">Dispatch</dt><dd>Orders before 2 pm<br>leave the same day</dd></div>
+            </dl>
+            <div class="live-dot"><i></i><span id="openNow">Checking our hours…</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="ct-faq" data-tone="light" aria-labelledby="faqTitle">
+      <div class="wrap ct-faq-grid">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Quick answers</p>
+          <h2 class="sec-title split" id="faqTitle">Before you <em>write.</em></h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq"><summary>How fast will I get a reply?<i aria-hidden="true"></i></summary><div class="faq-a"><p>Within one working day. Messages sent on Sunday are answered on Monday.</p></div></details>
+          <details class="faq"><summary>Do you supply hospitals in bulk?<i aria-hidden="true"></i></summary><div class="faq-a"><p>Yes. Send your product list with quantities and we will share a quotation with bulk pricing and delivery timelines.</p></div></details>
+          <details class="faq"><summary>Can I return a product?<i aria-hidden="true"></i></summary><div class="faq-a"><p>Unopened products in their original packaging can be returned. Write to order support with your invoice number and we will guide you.</p></div></details>
+          <details class="faq"><summary>Do you deliver outside my city?<i aria-hidden="true"></i></summary><div class="faq-a"><p>We deliver across India. Delivery time depends on your location and is confirmed with your order.</p></div></details>
+          <details class="faq"><summary>Can you help me choose the right device?<i aria-hidden="true"></i></summary><div class="faq-a"><p>Yes. Tell us how and where it will be used, and a product specialist will suggest the right option for your budget.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot" id="contact" data-tone="dark">
+    <div class="wrap">
+      <div class="foot-top">
+        <div>
+          <h2 class="foot-title">Restock alerts and bulk offers, <em>once a month.</em></h2>
+          <form class="news" id="newsForm" novalidate>
+            <label for="newsEmail" class="sr">Email address</label>
+            <input type="email" id="newsEmail" placeholder="you@hospital.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-pill">Subscribe</button>
+            <p class="news-msg" id="newsMsg" role="status"></p>
+          </form>
+        </div>
+        <div class="foot-cols">
+          <div><h3>Shop</h3><ul><li><a href="department.html?d=diagnostics">Diagnostics</a></li><li><a href="department.html?d=protection">Protection</a></li><li><a href="department.html?d=care">Patient care</a></li><li><a href="department.html?d=firstaid">First aid</a></li><li><a href="offers.html">Offers</a></li></ul></div>
+          <div><h3>Company</h3><ul><li><a href="about.html">About MedFaz</a></li><li><a href="bulk.html">Bulk orders</a></li><li><a href="quality.html">Quality promise</a></li><li><a href="careers.html">Careers</a></li><li><a href="insights.html">Insights</a></li></ul></div>
+          <div><h3>Help</h3><ul><li><a href="contact.html">Contact us</a></li><li><a href="shipping.html">Shipping</a></li><li><a href="returns.html">Returns</a></li><li><a href="help.html">FAQ</a></li><li><a href="track.html">Track order</a></li></ul></div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <a href="index.html" class="foot-logo"><img src="assets/images/logo-light.png" alt="MedFaz"></a>
+        <p>&copy; <span id="year">2026</span> MedFaz. All rights reserved. 3D heart model by neshallads on Sketchfab (CC BY 4.0).</p>
+        <ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms &amp; conditions</a></li><li><a href="sitemap.html">Sitemap</a></li></ul>
+        <div class="socials">
+          <a href="#top" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+          <a href="#top" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg></a>
+          <a href="#top" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4 9h4v11H4zM6 4a2 2 0 110 4 2 2 0 010-4zM10 9h4v2c1-2 6-2.5 6 2v7h-4v-6c0-2-3-2-3 0v6h-3z"/></svg></a>
+        </div>
+        <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search" id="search" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search products">
+    <div class="search-box">
+      <div class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <label for="searchInput" class="sr">Search products</label>
+        <input type="search" id="searchInput" placeholder="Search stethoscope, masks, thermometer..." autocomplete="off">
+        <button type="button" class="search-close" id="searchClose">Close</button>
+      </div>
+      <p class="search-hint mono" id="searchHint">Popular: BP monitor · N95 · Thermometer · First aid</p>
+      <ul class="search-list" id="searchList"></ul>
+    </div>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Cart">
+    <div class="drawer-head">
+      <h2>Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <ul class="drawer-list" id="cartList"></ul>
+    <div class="drawer-empty" id="cartEmpty">
+      <img src="assets/images/p-first-aid-kit.webp" alt="">
+      <p>Your cart is empty. Add products to request a quotation.</p>
+    </div>
+    <div class="drawer-foot">
+      <p><span>Items</span><b id="cartItems">0</b></p>
+      <button type="button" class="btn btn-pill" id="cartQuote">Request quotation</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="assets/js/vendor/three.bundle.min.js"></script>
+  <script src="assets/js/vendor/gltf-loader.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/js/vendor/SplitText.min.js"></script>
+  <script src="assets/js/vendor/lenis.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/hero3d.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/journey.js"></script>
+  <script src="assets/js/contact3d.js"></script>
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/transition.js"></script>
+</body>
+</html>
